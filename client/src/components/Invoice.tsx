@@ -100,13 +100,13 @@ export default function Invoice({
           className="h-6 object-contain"
           data-testid="img-paperfly-logo"
         />
-        <span className="text-xs font-bold text-green-800" data-testid="text-paperfly-name">PaperFly</span>
+        <span className="text-xs font-bold" style={{ color: 'rgb(126, 34, 206)' }} data-testid="text-paperfly-name">PaperFly</span>
       </div>
 
       {/* Items Table */}
       <table className="w-full mb-3 text-xs border-collapse" data-testid="table-items">
         <thead>
-          <tr className="bg-green-800 text-white">
+          <tr style={{ backgroundColor: 'rgb(126, 34, 206)' }} className="text-white">
             <th className="text-left py-1 px-2 font-semibold" data-testid="header-item-name">ITEM NAME</th>
             <th className="text-right py-1 px-2 font-semibold" data-testid="header-price">PRICE</th>
             <th className="text-center py-1 px-2 font-semibold" data-testid="header-qty">QTY</th>
@@ -128,7 +128,7 @@ export default function Invoice({
       {/* Summary and Signature */}
       <div className="flex justify-between mb-3 gap-4">
         <div className="pt-6">
-          <div className="border-t border-green-800 w-32 pt-1">
+          <div className="border-t w-32 pt-1" style={{ borderColor: 'rgb(126, 34, 206)' }}>
             <p className="text-xs" data-testid="text-signature-label">SIGNATURE</p>
           </div>
         </div>
@@ -150,7 +150,7 @@ export default function Invoice({
             <span className="font-semibold">Paid</span>
             <span data-testid="text-paid">: {paid}</span>
           </div>
-          <div className="border-t border-green-800 pt-1">
+          <div className="border-t pt-1" style={{ borderColor: 'rgb(126, 34, 206)' }}>
             <div className="flex justify-between gap-8">
               <span className="font-bold">Due</span>
               <span className="font-bold" data-testid="text-due">: {due}</span>
@@ -171,14 +171,14 @@ export default function Invoice({
             data-testid="barcode-element"
           />
           <div className="flex justify-between items-center gap-12 mt-2 text-sm">
-            <span className="font-bold text-green-800" data-testid="text-point-code">{pointCodeName}</span>
-            <span className="font-bold text-green-800" data-testid="text-route-code">Route: {routeCode}</span>
+            <span className="font-bold" style={{ color: 'rgb(126, 34, 206)' }} data-testid="text-point-code">{pointCodeName}</span>
+            <span className="font-bold" style={{ color: 'rgb(126, 34, 206)' }} data-testid="text-route-code">Route: {routeCode}</span>
           </div>
         </div>
       </div>
 
       {/* Footer */}
-      <div className="bg-green-800 text-white py-1 px-2 flex justify-between items-center text-xs -mx-4">
+      <div className="text-white py-1 px-2 flex justify-between items-center text-xs -mx-4" style={{ backgroundColor: 'rgb(126, 34, 206)' }}>
         <div className="flex items-center gap-2">
           <span data-testid="text-footer-left">{bottomLeft}</span>
         </div>
