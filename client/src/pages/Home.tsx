@@ -1,3 +1,6 @@
+import { Link } from "wouter";
+import { Button } from "@/components/ui/button";
+import { FileText, Tag } from "lucide-react";
 import PrintableInvoices from "@/components/PrintableInvoices";
 
 export default function Home() {
@@ -14,8 +17,8 @@ export default function Home() {
           name: "খেজুর বানাম বরফি + honey",
           price: "2,000.00 Tk",
           quantity: 1,
-          total: "2,000.00 Tk"
-        }
+          total: "2,000.00 Tk",
+        },
       ],
       productTotal: "2,000.00 Tk",
       shipping: "0.00 Tk",
@@ -26,7 +29,7 @@ export default function Home() {
       pointCodeName: "Gazipur-B9",
       routeCode: "D",
       bottomLeft: "🌐 devsify.com",
-      bottomRight: "On behalf of PaperFly"
+      bottomRight: "On behalf of PaperFly",
     },
     {
       orderNo: "6",
@@ -40,8 +43,8 @@ export default function Home() {
           name: "Product Sample Item",
           price: "1,500.00 Tk",
           quantity: 1,
-          total: "1,500.00 Tk"
-        }
+          total: "1,500.00 Tk",
+        },
       ],
       productTotal: "1,500.00 Tk",
       shipping: "0.00 Tk",
@@ -52,7 +55,7 @@ export default function Home() {
       pointCodeName: "Gazipur-B9",
       routeCode: "D",
       bottomLeft: "🌐 devsify.com",
-      bottomRight: "On behalf of PaperFly"
+      bottomRight: "On behalf of PaperFly",
     },
     {
       orderNo: "7",
@@ -66,8 +69,8 @@ export default function Home() {
           name: "Premium Product Bundle",
           price: "3,200.00 Tk",
           quantity: 1,
-          total: "3,200.00 Tk"
-        }
+          total: "3,200.00 Tk",
+        },
       ],
       productTotal: "3,200.00 Tk",
       shipping: "0.00 Tk",
@@ -78,9 +81,27 @@ export default function Home() {
       pointCodeName: "Gazipur-B9",
       routeCode: "D",
       bottomLeft: "🌐 devsify.com",
-      bottomRight: "On behalf of PaperFly"
-    }
+      bottomRight: "© paperfly.com.bd",
+    },
   ];
 
-  return <PrintableInvoices invoices={sampleInvoices} />;
+  return (
+    <div>
+      {/* Navigation */}
+      <div className="no-print p-4 bg-gray-100 border-b flex gap-3">
+        <Button variant="default" data-testid="button-nav-invoices">
+          <FileText className="w-4 h-4 mr-2" />
+          Invoices
+        </Button>
+        <Link href="/labels">
+          <Button variant="outline" data-testid="button-nav-labels">
+            <Tag className="w-4 h-4 mr-2" />
+            Shipping Labels
+          </Button>
+        </Link>
+      </div>
+      
+      <PrintableInvoices invoices={sampleInvoices} />
+    </div>
+  );
 }
