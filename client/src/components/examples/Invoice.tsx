@@ -1,0 +1,32 @@
+import Invoice from "../Invoice";
+
+export default function InvoiceExample() {
+  return (
+    <Invoice
+      orderNo="5"
+      invoiceDate="14/01/2024"
+      cod="2,000.00 Tk"
+      customerName="Test Customer"
+      customerAddress="Dhaka, Bangladesh"
+      customerPhone="123456789"
+      items={[
+        {
+          name: "খেজুর বানাম বরফি + honey",
+          price: "2,000.00 Tk",
+          quantity: 1,
+          total: "2,000.00 Tk"
+        }
+      ]}
+      productTotal="2,000.00 Tk"
+      shipping="0.00 Tk"
+      payableAmount="2,000.00 Tk"
+      paid="0.00 Tk"
+      due="2,000.00 Tk"
+      barcodeValue="PFLbd-2342343"
+      pointCodeName="Gazipur-B9"
+      routeCode="D"
+      bottomLeft="🌐 test.me"
+      bottomRight="Bottom Summary Test"
+    />
+  );
+}
