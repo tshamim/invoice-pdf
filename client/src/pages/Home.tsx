@@ -25,8 +25,8 @@ export default function Home() {
       barcodeValue: "PFLbd-2342343",
       pointCodeName: "Gazipur-B9",
       routeCode: "D",
-      bottomLeft: "🌐 test.me",
-      bottomRight: "Bottom Summary Test"
+      bottomLeft: "🌐 devsify.com",
+      bottomRight: "On behalf of PaperFly"
     },
     {
       orderNo: "6",
@@ -51,8 +51,8 @@ export default function Home() {
       barcodeValue: "PFLbd-2342343",
       pointCodeName: "Gazipur-B9",
       routeCode: "D",
-      bottomLeft: "🌐 test.me",
-      bottomRight: "Bottom Summary Test"
+      bottomLeft: "🌐 devsify.com",
+      bottomRight: "On behalf of PaperFly"
     },
     {
       orderNo: "7",
@@ -77,8 +77,8 @@ export default function Home() {
       barcodeValue: "PFLbd-2342343",
       pointCodeName: "Gazipur-B9",
       routeCode: "D",
-      bottomLeft: "🌐 test.me",
-      bottomRight: "Bottom Summary Test"
+      bottomLeft: "🌐 devsify.com",
+      bottomRight: "On behalf of PaperFly"
     }
   ];
 

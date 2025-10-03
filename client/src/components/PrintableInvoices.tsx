@@ -57,9 +57,6 @@ export default function PrintableInvoices({ invoices }: PrintableInvoicesProps) 
             {index < invoices.length - 1 && (
               <div className="cut-line flex items-center justify-center gap-2 my-2 py-2 border-t-2 border-dashed border-gray-400 no-print-cutline">
                 <Scissors className="w-4 h-4 text-gray-500" data-testid={`icon-scissors-${index}`} />
-                <span className="text-xs text-gray-500" data-testid={`text-cut-line-${index}`}>
-                  Cut along dotted line
-                </span>
               </div>
             )}
           </div>
