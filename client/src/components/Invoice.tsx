@@ -1,5 +1,6 @@
 import Barcode from "react-barcode";
 import logoImage from "@assets/generated_images/Green_tree_company_logo_a1cbfc7d.png";
+import paperflyLogo from "@assets/stock_images/paperfly_courier_del_6b53cefd.jpg";
 import { Scissors } from "lucide-react";
 
 interface InvoiceItem {
@@ -90,10 +91,22 @@ export default function Invoice({
         <p className="text-xs" data-testid="text-customer-phone">{customerPhone}</p>
       </div>
 
+      {/* Courier Partner */}
+      <div className="flex items-center justify-end gap-2 mb-2 pb-2 border-b border-gray-200">
+        <span className="text-xs font-semibold text-gray-600">Courier Partner:</span>
+        <img 
+          src={paperflyLogo} 
+          alt="PaperFly" 
+          className="h-6 object-contain"
+          data-testid="img-paperfly-logo"
+        />
+        <span className="text-xs font-bold text-green-800" data-testid="text-paperfly-name">PaperFly</span>
+      </div>
+
       {/* Items Table */}
       <table className="w-full mb-3 text-xs border-collapse" data-testid="table-items">
         <thead>
-          <tr className="bg-black text-white">
+          <tr className="bg-green-800 text-white">
             <th className="text-left py-1 px-2 font-semibold" data-testid="header-item-name">ITEM NAME</th>
             <th className="text-right py-1 px-2 font-semibold" data-testid="header-price">PRICE</th>
             <th className="text-center py-1 px-2 font-semibold" data-testid="header-qty">QTY</th>
@@ -115,7 +128,7 @@ export default function Invoice({
       {/* Summary and Signature */}
       <div className="flex justify-between mb-3 gap-4">
         <div className="pt-6">
-          <div className="border-t border-black w-32 pt-1">
+          <div className="border-t border-green-800 w-32 pt-1">
             <p className="text-xs" data-testid="text-signature-label">SIGNATURE</p>
           </div>
         </div>
@@ -137,7 +150,7 @@ export default function Invoice({
             <span className="font-semibold">Paid</span>
             <span data-testid="text-paid">: {paid}</span>
           </div>
-          <div className="border-t border-black pt-1">
+          <div className="border-t border-green-800 pt-1">
             <div className="flex justify-between gap-8">
               <span className="font-bold">Due</span>
               <span className="font-bold" data-testid="text-due">: {due}</span>
@@ -151,21 +164,21 @@ export default function Invoice({
         <div className="text-center">
           <Barcode 
             value={barcodeValue} 
-            width={1.5}
-            height={35}
-            fontSize={11}
+            width={2}
+            height={50}
+            fontSize={14}
             displayValue={true}
             data-testid="barcode-element"
           />
-          <div className="flex justify-between items-center gap-8 mt-1 text-xs">
-            <span className="font-medium" data-testid="text-point-code">{pointCodeName}</span>
-            <span className="font-medium" data-testid="text-route-code">{routeCode}</span>
+          <div className="flex justify-between items-center gap-12 mt-2 text-sm">
+            <span className="font-bold text-green-800" data-testid="text-point-code">{pointCodeName}</span>
+            <span className="font-bold text-green-800" data-testid="text-route-code">Route: {routeCode}</span>
           </div>
         </div>
       </div>
 
       {/* Footer */}
-      <div className="bg-black text-white py-1 px-2 flex justify-between items-center text-xs -mx-4">
+      <div className="bg-green-800 text-white py-1 px-2 flex justify-between items-center text-xs -mx-4">
         <div className="flex items-center gap-2">
           <span data-testid="text-footer-left">{bottomLeft}</span>
         </div>
